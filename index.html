@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Anonymous Confession</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Anonymous Confession</h1>
+
+    <p class="tagline">
+      Share your thoughts anonymously. Only the admin can view them.
+    </p>
+
+    <div class="input-box">
+      <textarea
+        id="confession"
+        placeholder="Write what you’ve been holding inside..."
+      ></textarea>
+
+      <p id="charCount">0 / 300 characters</p>
+
+      <button onclick="sendConfession()">Submit Confession</button>
+    </div>
+
+    <p class="note">
+      Your confession is sent privately and will never be shown publicly.
+    </p>
+
+    <!-- ADMIN BUTTON -->
+    <div class="admin-btn-wrapper">
+      <a href="admin.html" class="admin-btn">Admin Panel</a>
+    </div>
+
+    <footer>
+      Made with honesty 🌿
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

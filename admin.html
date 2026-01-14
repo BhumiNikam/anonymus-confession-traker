@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- LOGIN SECTION -->
+    <div id="loginBox">
+      <h1>Admin Login</h1>
+
+      <input type="text" id="username" placeholder="Username">
+      <input type="password" id="password" placeholder="Password">
+
+      <button onclick="login()">Login</button>
+
+      <p id="loginError" style="color:red; text-align:center;"></p>
+    </div>
+
+    <!-- ADMIN PANEL -->
+    <div id="adminPanel" style="display:none;">
+      <h1>Admin Panel</h1>
+
+      <ul id="adminList"></ul>
+
+      <p id="noData" style="text-align:center; color:#888;">
+        No confessions found.
+      </p>
+
+      <button onclick="logout()">Logout</button>
+    </div>
+
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>
